@@ -4,7 +4,7 @@
 
 **Q: What programming language does this use?**
 
-**A:** The program was built using C# in Visual Studio 2019 using the 4.7.2 .Net Framework.
+**A:** The program was built using C# in Visual Studio 2019 using the 4.5.2 .Net Framework.
 
 **Q: Is this an official Qlik tool?**
 
