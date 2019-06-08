@@ -1,3 +1,3 @@
 1.0-beta:
 
-* Still in beta stages of development.
+* Still in the beta stages of development.
